@@ -1,0 +1,2 @@
+This was about looking further into wireshark and filtering by ARP, for ARP requests and returns and finding those pings that will occur and pop up in the feed and also securing the MAC from the return.
+This lab was somewhat confusing but I managed to get through it, although I dont seem to be able to find the ARP return, I dont know I just felt a bit lost I guess from this lab.
