@@ -1,0 +1,1 @@
+This lab seems like it was more of a setup for another lab being done in next class but it was establishing a virtual network in Packet Tracer with MAC addresses, IPs, and making sure every PC can contact one another.  This was more just straight forward and simple wasn't really anything new to add just ping, and arp -a as a new command to view arp entries but there was none.
